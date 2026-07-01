@@ -1,8 +1,8 @@
 import React from 'react'
 
-const Greeting = () => {
+const Greeting = ({userName = "사용자"}) => {
   // logic
-  const userName = "홍길동";
+  // const userName = "홍길동";
 
   // view : return 키워드 옆에 작성
   return (
